@@ -134,7 +134,7 @@ ${edge('#181224')}
 fs.writeFileSync('index.html',page(L.tr));fs.writeFileSync('en/index.html',page(L.en));
 const nf=k=>`<section lang="${k}"><h1>${L[k].nf[0]}</h1><p>${L[k].nf[1]}</p><a class="btn" href="${SITE+L[k].path}">${L[k].nf[2]}</a></section>`;
 fs.writeFileSync('404.html',`<!doctype html>
-<html lang="tr"><head>${head(L.tr,{title:'404 | Kunarimew',desc:L.tr.nf[0],root:'/kunarimew_site/',index:false})}</head>
+<html lang="tr"><head>${head(L.tr,{title:'404 | Kunarimew',desc:L.tr.nf[0],root:'/',index:false})}</head>
 <body class="nf"><main>${nf('tr')}${nf('en')}</main></body></html>
 `);
 const alt=`<xhtml:link rel="alternate" hreflang="tr" href="${SITE}"/><xhtml:link rel="alternate" hreflang="en" href="${SITE}en/"/><xhtml:link rel="alternate" hreflang="x-default" href="${SITE}en/"/>`;

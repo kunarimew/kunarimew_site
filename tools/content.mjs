@@ -1,4 +1,4 @@
-export const SITE='https://kunarimew.github.io/kunarimew_site/';
+export const SITE='https://kunarimew.com/';
 export const UPDATED='2026-12-25';
 // zemin, yazi, sahne adi
 export const SCENES=[
