@@ -13,6 +13,8 @@ Kütüphanesiz HTML, CSS ve JavaScript. Blok sahneleri `assets/js/blocks.js` iç
 | Favicon ve ikonlar | `tools/images.py` |
 | Paylaşım görselleri | `tools/og.mjs` |
 
+Yayın: `git push origin main main:gh-pages` (Pages `gh-pages` dalını sunar).
+
 Metin değişince `node tools/build.mjs` çalıştır; `index.html` ve `en/index.html` elle düzenlenmez.
 Hizmet başlığı değişirse önce `tools/fit.mjs`. Alan adı alınırsa `tools/content.mjs` içindeki `SITE` ve `build.mjs` içindeki 404 kök yolu değişir.
 
