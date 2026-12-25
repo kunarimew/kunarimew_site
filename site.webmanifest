@@ -1,0 +1,29 @@
+{
+ "name": "Kunarimew",
+ "short_name": "Kunarimew",
+ "description": "Kunarimew web sitesi, mobil uygulama, video, yapay zekâ ile üretim, AI otomasyon, Meta reklam yönetimi, sosyal medya ve dijital pazarlama hizmeti verir.",
+ "lang": "tr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "browser",
+ "background_color": "#DF1E36",
+ "theme_color": "#DF1E36",
+ "icons": [
+  {
+   "src": "assets/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
